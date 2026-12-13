@@ -5,3 +5,4 @@ _site/
 .DS_Store
 graphify-out/
 .jules/
+/src/assets/social.png

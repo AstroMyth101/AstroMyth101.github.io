@@ -1,15 +1,14 @@
 {
   "name": "astromyth101-portfolio",
   "version": "1.0.0",
-  "description": "Personal portfolio of Rashid Al-Ma'awali, built with Eleventy (plain static HTML output).",
+  "description": "AstroMyth engineering, software and research.",
   "license": "MIT",
-  "author": "Rashid Al-Ma'awali",
+  "author": "AstroMyth",
   "private": true,
   "scripts": {
-    "prepare": "git config core.hooksPath .githooks || exit 0",
-    "build": "eleventy",
-    "serve": "eleventy --serve",
-    "clean": "rimraf _site"
+    "build": "node scripts/build.mjs && eleventy",
+    "serve": "node scripts/build.mjs && eleventy --serve",
+    "clean": "node -e \"require('node:fs').rmSync('_site',{recursive:true,force:true})\""
   },
   "devDependencies": {
     "@11ty/eleventy": "^3.1.2",

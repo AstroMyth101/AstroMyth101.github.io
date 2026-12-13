@@ -2,7 +2,7 @@
 
 ## Supported Versions
 
-This repository contains the source of a personal portfolio website built with
+This repository contains the source of the AstroMyth website built with
 Eleventy and deployed to GitHub Pages. Only the latest version on the `main`
 branch (and the site deployed from it at <https://astromyth101.github.io>) is
 supported.
@@ -33,5 +33,5 @@ Reports are welcome for anything in this repository, for example:
 - The build pipeline and GitHub Actions workflows
 - Dependency vulnerabilities that affect the built site
 
-This is a personal project maintained on a best-effort basis; reports are
+This is an independent project maintained on a best-effort basis; reports are
 usually acknowledged within a few days.
